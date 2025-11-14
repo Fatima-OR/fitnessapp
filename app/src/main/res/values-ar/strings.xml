@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SleepWell</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_tagline">تتبع أحلامك</string>
+    <string name="onboarding_title_1">تتبع نومك</string>
+    <string name="onboarding_desc_1">راقب أنماط نومك وحسن صحتك من خلال رؤى مفصلة</string>
+    <string name="onboarding_title_2">تذكيرات ذكية</string>
+    <string name="onboarding_desc_2">احصل على إشعارات مخصصة لوقت النوم والاستيقاظ</string>
+    <string name="onboarding_title_3">حياة أفضل</string>
+    <string name="onboarding_desc_3">حقق أهداف صحتك من خلال تحليلات النوم المتقدمة</string>
+    <string name="get_started">ابدأ الآن</string>
+
+    <!-- Authentication -->
+    <string name="signup_title">إنشاء حساب</string>
+    <string name="login_title">مرحبا بعودتك</string>
+    <string name="login_subtitle">سجل الدخول للمتابعة</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="date_of_birth">تاريخ الميلاد (يوم/شهر/سنة)</string>
+    <string name="signup_button">التسجيل</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="already_have_account">لديك حساب؟ سجل الدخول</string>
+    <string name="dont_have_account">ليس لديك حساب؟ سجل الآن</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">لوحة التحكم</string>
+    <string name="last_night">الليلة الماضية</string>
+    <string name="you_slept">لقد نمت %1$d ساعة %2$d دقيقة</string>
+    <string name="quality">الجودة: %s</string>
+    <string name="no_sleep_data">لا توجد بيانات نوم</string>
+    <string name="insight">💡 رؤية</string>
+    <string name="recent_sessions">الجلسات الأخيرة</string>
+    <string name="add_sleep_session">إضافة جلسة نوم</string>
+
+    <!-- Goals -->
+    <string name="goals">الأهداف</string>
+    <string name="your_sleep_goal">هدف نومك</string>
+    <string name="complete">مكتمل</string>
+    <string name="current">الحالي</string>
+    <string name="goal">الهدف</string>
+    <string name="no_active_goal">لا يوجد هدف نشط</string>
+    <string name="set_goal_description">حدد هدفًا لتتبع تقدمك</string>
+    <string name="goal_history">سجل الأهداف</string>
+    <string name="set_sleep_goal">تحديد هدف النوم</string>
+    <string name="target_hours">الساعات المستهدفة في الليلة</string>
+    <string name="minimum_quality">الحد الأدنى للجودة: %s</string>
+    <string name="set_goal">تحديد الهدف</string>
+
+    <!-- Tips -->
+    <string name="tips">نصائح</string>
+    <string name="sleep_better_tonight">نم أفضل الليلة</string>
+    <string name="need_more_help">تحتاج مزيدًا من المساعدة؟</string>
+    <string name="consult_specialist">استشر أخصائي النوم إذا استمرت مشاكل النوم لديك.</string>
+
+    <!-- Profile -->
+    <string name="profile">الملف الشخصي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="receive_reminders">استقبال التذكيرات</string>
+    <string name="auto_mode">الوضع التلقائي</string>
+    <string name="automatic_tracking">التتبع التلقائي للنوم</string>
+    <string name="language">اللغة</string>
+    <string name="theme">المظهر</string>
+    <string name="light_mode">الوضع الفاتح</string>
+    <string name="logout">تسجيل الخروج</string>
+
+    <!-- Quality Levels -->
+    <string name="quality_poor">سيئة</string>
+    <string name="quality_fair">مقبولة</string>
+    <string name="quality_good">جيدة</string>
+    <string name="quality_very_good">جيدة جدًا</string>
+    <string name="quality_excellent">ممتازة</string>
+
+    <!-- Common -->
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="hours">ساعات</string>
+    <string name="minutes">دقائق</string>
+</resources>
+

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SleepWell</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="splash_tagline">Suivez Vos Rêves</string>
+    <string name="onboarding_title_1">Suivez Votre Sommeil</string>
+    <string name="onboarding_desc_1">Analysez vos habitudes de sommeil et améliorez votre santé avec des informations détaillées</string>
+    <string name="onboarding_title_2">Rappels Intelligents</string>
+    <string name="onboarding_desc_2">Recevez des notifications personnalisées pour l\'heure du coucher et du réveil</string>
+    <string name="onboarding_title_3">Meilleure Vie</string>
+    <string name="onboarding_desc_3">Atteignez vos objectifs de bien-être avec nos analyses avancées du sommeil</string>
+    <string name="get_started">Commencer</string>
+
+    <!-- Authentication -->
+    <string name="signup_title">Créer un Compte</string>
+    <string name="login_title">Bon Retour</string>
+    <string name="login_subtitle">Connectez-vous pour continuer</string>
+    <string name="full_name">Nom Complet</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de Passe</string>
+    <string name="date_of_birth">Date de Naissance (JJ/MM/AAAA)</string>
+    <string name="signup_button">S\'inscrire</string>
+    <string name="login_button">Se Connecter</string>
+    <string name="already_have_account">Vous avez déjà un compte ? Connectez-vous</string>
+    <string name="dont_have_account">Vous n\'avez pas de compte ? Inscrivez-vous</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Tableau de Bord</string>
+    <string name="last_night">Dernière Nuit</string>
+    <string name="you_slept">Vous avez dormi %1$dh %2$dm</string>
+    <string name="quality">Qualité : %s</string>
+    <string name="no_sleep_data">Aucune donnée de sommeil</string>
+    <string name="insight">💡 Aperçu</string>
+    <string name="recent_sessions">Sessions Récentes</string>
+    <string name="add_sleep_session">Ajouter une Session</string>
+
+    <!-- Goals -->
+    <string name="goals">Objectifs</string>
+    <string name="your_sleep_goal">Votre Objectif de Sommeil</string>
+    <string name="complete">Complété</string>
+    <string name="current">Actuel</string>
+    <string name="goal">Objectif</string>
+    <string name="no_active_goal">Aucun Objectif Actif</string>
+    <string name="set_goal_description">Définissez un objectif pour suivre vos progrès</string>
+    <string name="goal_history">Historique des Objectifs</string>
+    <string name="set_sleep_goal">Définir un Objectif</string>
+    <string name="target_hours">Heures Cibles par Nuit</string>
+    <string name="minimum_quality">Qualité Minimale : %s</string>
+    <string name="set_goal">Définir l\'Objectif</string>
+
+    <!-- Tips -->
+    <string name="tips">Conseils</string>
+    <string name="sleep_better_tonight">Mieux Dormir Ce Soir</string>
+    <string name="need_more_help">Besoin d\'Aide ?</string>
+    <string name="consult_specialist">Consultez un spécialiste si vous avez des problèmes de sommeil persistants.</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="settings">Paramètres</string>
+    <string name="notifications">Notifications</string>
+    <string name="receive_reminders">Recevoir des rappels</string>
+    <string name="auto_mode">Mode Auto</string>
+    <string name="automatic_tracking">Suivi automatique</string>
+    <string name="language">Langue</string>
+    <string name="theme">Thème</string>
+    <string name="light_mode">Mode Clair</string>
+    <string name="logout">Déconnexion</string>
+
+    <!-- Quality Levels -->
+    <string name="quality_poor">Mauvaise</string>
+    <string name="quality_fair">Passable</string>
+    <string name="quality_good">Bonne</string>
+    <string name="quality_very_good">Très Bonne</string>
+    <string name="quality_excellent">Excellente</string>
+
+    <!-- Common -->
+    <string name="add">Ajouter</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="hours">Heures</string>
+    <string name="minutes">Minutes</string>
+</resources>
